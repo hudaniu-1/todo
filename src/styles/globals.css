@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 主题变量：默认深色（满足 AGENTS.md），可切换浅色（满足 PRD.md） */
+:root {
+  color-scheme: dark;
+  --bg: 10 10 10;
+  --fg: 255 255 255;
+  --card: 17 17 17;
+  --border: 38 38 38;
+}
+
+html.light {
+  color-scheme: light;
+  --bg: 250 250 250;
+  --fg: 10 10 10;
+  --card: 255 255 255;
+  --border: 228 228 231;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
+
+/* 平滑滚动动画 */
+html {
+  scroll-behavior: smooth;
+}
+
